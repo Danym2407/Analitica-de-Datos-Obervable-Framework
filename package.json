@@ -1,0 +1,20 @@
+{
+  "name": "calidad-aire-zmvm",
+  "version": "1.0.0",
+  "description": "Análisis y Predicción de la Calidad del Aire en la ZMVM",
+  "type": "module",
+  "scripts": {
+    "dev": "observable preview",
+    "build": "observable build"
+  },
+  "dependencies": {
+    "@observablehq/framework": "latest",
+    "@observablehq/plot": "latest",
+    "d3": "^7.8.0",
+    "arquero": "^5.3.0",
+    "apache-arrow": "^14.0.1"
+  },
+  "devDependencies": {
+    "@observablehq/stdlib": "latest"
+  }
+}
